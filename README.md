@@ -33,6 +33,6 @@ A real-time, mobile-responsive Cryptocurrency Dashboard built with **Vanilla Jav
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/SejolPatra/crypto-tracker-dashboard.git](https://github.com/SejolPatra/crypto-tracker-dashboard.git)
+   git clone https://github.com/SejolPatra/crypto-tracker-dashboard.git
    ```
    
