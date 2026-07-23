@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crypto Tracker Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="brand">
+      <h1>📈 Crypto Tracker</h1>
+      <span id="lastUpdated" class="last-updated">Updating...</span>
+    </div>
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search by coin or symbol..." />
+      <select id="sortSelect">
+        <option value="default">Sort By: Rank</option>
+        <option value="price-high">Price: High to Low</option>
+        <option value="price-low">Price: Low to High</option>
+        <option value="gainers">Top Gainers (24h)</option>
+      </select>
+      <button id="watchlistToggleBtn" class="filter-btn">
+        ⭐ Watchlist (<span id="watchlistCount">0</span>)
+      </button>
+      <button id="themeToggleBtn" class="filter-btn" aria-label="Toggle Theme">
+        <span id="themeIcon">☀️</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="cryptoGrid" class="crypto-grid">
+      <!-- Crypto cards dynamic rendering zone -->
+    </div>
+  </main>
+
+  <!-- Modal Window for Extended Stats -->
+  <div id="coinModal" class="modal-overlay hidden" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModalBtn" class="modal-close-btn" aria-label="Close modal">&times;</button>
+      <div id="modalBody">
+        <!-- Dynamic content injected by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
