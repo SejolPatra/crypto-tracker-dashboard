@@ -1,4 +1,4 @@
-# 📈 Crypto Tracker Dashboard
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fb2fccd3-5fa4-4957-adb0-7a9d76e713ca" /># 📈 Crypto Tracker Dashboard
 
 A real-time, mobile-responsive Cryptocurrency Dashboard built with **Vanilla JavaScript**, **CSS3**, and **HTML5**. It fetches live market data from the **CoinGecko REST API**, featuring searching, sorting, watchlist persistence, extended coin stats, and dark/light theme switching.
 
@@ -33,4 +33,6 @@ A real-time, mobile-responsive Cryptocurrency Dashboard built with **Vanilla Jav
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/crypto-tracker-dashboard.git](https://github.com/YOUR_USERNAME/crypto-tracker-dashboard.git)
+   git clone [https://github.com/SejolPatra/crypto-tracker-dashboard.git](https://github.com/SejolPatra/crypto-tracker-dashboard.git)
+   ```
+   
