@@ -5,7 +5,7 @@ A real-time, mobile-responsive Cryptocurrency Dashboard built with **Vanilla Jav
 ---
 
 ## 🚀 Live Demo
-*(Optional: Insert your live site link here once hosted on GitHub Pages, Netlify, or Vercel)*
+[View Live Demo](https://sejolpatra.github.io/crypto-tracker-dashboard/)
 
 ---
 
